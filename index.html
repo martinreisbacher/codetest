@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jumpaka: Legends of the Fluff</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <h1>Jumpaka: Legends of the Fluff</h1>
+  <p><b>Leertaste = Start / Springen | Enter = Neustart | R = Highscore reset</b></p>
+
+  <div class="controls">
+    <button id="sizeNormal">Normale Grösse</button>
+    <button id="sizeResponsive">Skalierbare Grösse</button>
+  </div>
+
+  <div class="section-title">Schwierigkeit</div>
+  <div class="difficulty-panel">
+    <button id="diffEasy">Leicht</button>
+    <button id="diffNormal">Normal</button>
+    <button id="diffHard">Schwer</button>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div class="section-title">Skins</div>
+  <div id="skinPanel" class="skin-panel"></div>
+  <div id="skinHighscoreDisplay" class="skin-highscore"></div>
+
+  <div class="skin-preview-wrap">
+    <div id="skinPreviewLabel" class="skin-preview-label">Preview: Alpacacino</div>
+    <canvas id="skinPreview" width="220" height="120"></canvas>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
